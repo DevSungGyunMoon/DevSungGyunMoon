@@ -4,7 +4,7 @@ Java와 Spring Boot로 백엔드를 만드는 신입 개발자입니다. 만든 
 
 ## 프로젝트
 
-### 1. [ticketing](https://github.com/QDCore/ticketing) — 공연 예매 백엔드
+### 1. [ticketing](https://github.com/DevSungGyunMoon/ticketing) — 공연 예매 백엔드
 
 Java 21 · Spring Boot 3.5 · JPA · MySQL 8 · Redis 7 · Docker Compose · GitHub Actions
 
@@ -14,7 +14,7 @@ Java 21 · Spring Boot 3.5 · JPA · MySQL 8 · Redis 7 · Docker Compose · Git
 - 한 행을 두고 다투는 예매 구조에서는 낙관적 락의 재시도가 490회까지 늘어 비관적 락이 약 5배 빠름. 로컬 Docker 환경에서 잰 값이라 절대값이 아닌 상대 비교로 해석
 - 단계별 커밋과 트러블슈팅 기록(테스트 멈춤, `@Version`을 붙여도 남던 데드락, 실행되지 않던 재시도)을 README에 정리
 
-### 2. [movie-review-api](https://github.com/QDCore/movie-review-api) — 영화 리뷰 커뮤니티 API
+### 2. [movie-review-api](https://github.com/DevSungGyunMoon/movie-review-api) — 영화 리뷰 커뮤니티 API
 
 Java 21 · Spring Boot 3.5 · JPA · MySQL 8 · Redis 7 · Flyway · Docker Compose · GitHub Actions · AWS EC2
 
@@ -24,7 +24,7 @@ Java 21 · Spring Boot 3.5 · JPA · MySQL 8 · Redis 7 · Flyway · Docker Comp
 - Redis를 직접 내려 장애를 재현. 캐시 예외로 조회가 멈추던 것을 1초 뒤 DB로 우회하도록 수정
 - 운영 중인 DB에 Flyway를 baseline 방식으로 도입해 데이터를 그대로 둔 채 전환. 도커 이미지 560MB → 423MB
 
-### 3. [booklog](https://github.com/QDCore/booklog) — 독서 기록 커뮤니티 백엔드
+### 3. [booklog](https://github.com/DevSungGyunMoon/booklog) — 독서 기록 커뮤니티 백엔드
 
 Java 21 · Spring Boot 3.5 · Spring Security · JPA · H2
 
@@ -36,7 +36,7 @@ Java 21 · Spring Boot 3.5 · Spring Security · JPA · H2
 
 | 저장소 | 내용 | 소속 · 결과 |
 |---|---|---|
-| [pinn-fire-surrogate](https://github.com/QDCore/pinn-fire-surrogate) | 화재에 노출된 구조물의 열-기계 연성 거동을 예측하는 PINN surrogate. 동적 손실 가중치와 중요도 샘플링으로 학습을 안정화 (검증 NMAE 0.0915%) | 동서대학교 · 한국지능시스템학회(KIIS) 2026 춘계학술대회 발표 |
+| [pinn-fire-surrogate](https://github.com/DevSungGyunMoon/pinn-fire-surrogate) | 화재에 노출된 구조물의 열-기계 연성 거동을 예측하는 PINN surrogate. 동적 손실 가중치와 중요도 샘플링으로 학습을 안정화 (검증 NMAE 0.0915%) | 동서대학교 · 한국지능시스템학회(KIIS) 2026 춘계학술대회 발표 |
 | 위 저장소의 선행 연구 | 외력에 따른 물체의 응력 분포와 변형을 PINN으로 예측하고 물리 엔진으로 시각화 | 동서대학교 일반대학원 · 한국지능시스템학회(KIIS) 2025 추계학술대회 발표 |
 
 발표 논문
